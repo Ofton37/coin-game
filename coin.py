@@ -1,11 +1,15 @@
 import random
 
+# 名前の入力を促す処理を追加
+print("Who are you?")
+name = input("> ")
+print(f"Hello, {name}!")
+
 print("Tossing a coin...")
 heads = 0
 tails = 0
 
 for i in range(1, 4):
-    # random.choiceで"Heads"か"Tails"をランダムに選ぶ
     result = random.choice(["Heads", "Tails"])
     print(f"Round {i}: {result}")
     if result == "Heads":
